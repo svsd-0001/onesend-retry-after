@@ -1,14 +1,11 @@
 # OneSend Sentinel
 
-Can a checkout retry reach the store before the app sees `retry_after`?
-
-This is a small client-side test for [ACP #344](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344).
-It uses the 3 s and 10 s delays from [Daniel's experiment](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344#issuecomment-7891146744)
-to look at a different part of the call path.
+An offline test of MCP checkout retries in OpenAI Agents Python 0.28.0.
+The 3 s and 10 s delays come from the [experiment in ACP #344](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344#issuecomment-7891146744).
 
 ## Run locally
 
-Use Python 3.12. The tests run offline after installation.
+Python 3.12. The tests run offline after installation.
 
 ```sh
 python3.12 -m venv .venv
@@ -16,7 +13,7 @@ python3.12 -m venv .venv
 .venv/bin/python -IB test_sdk_retry.py -q
 ```
 
-## What reached the store?
+## Requests before the first error callback
 
 A scripted agent calls `complete_checkout_session` once through OpenAI Agents
 Python 0.28.0 and MCP 2.4.0. The in-memory store returns a JSON-RPC error
@@ -38,5 +35,6 @@ between arrivals using a monotonic clock. The exact time varies.
 
 The SDK uses Streamable HTTP with an in-memory `httpx2.MockTransport`.
 No model inference, live store, credentials or payments are involved.
-The test stops when the scripted agent reports the delay. It checks SDK
-retry timing only, without drawing conclusions about any merchant's setup.
+
+
+[Results in ACP #344](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344#issuecomment-7891762574) · [Retry semantics in ACP #345](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/pull/345#issuecomment-7891800758)
