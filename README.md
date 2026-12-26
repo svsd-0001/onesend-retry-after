@@ -1,5 +1,7 @@
 # OneSend Sentinel · MCP retries
 
+[SDK release comparison](#reproduce-the-comparison) · [Checkout timing simulator](#checkout-replay) · [Checkout callback](#server-delay-hints)
+
 **The client is set to wait 250 ms. How soon does the next tool request arrive?**
 
 An in-memory peer returns a complete JSON-RPC error for a read-only tool.
@@ -56,7 +58,73 @@ below 125 ms for the first two codes on 0.28.0. All other medians must reach
 The test checks complete error replies. It sends no server delay hint and
 makes no claim about lost connections or whether a real tool finished.
 
-## Checkout experiment · Server delay hints
+## Checkout replay
+
+**Two scheduled reads can match the worst reporting delay of five-second polling.** In this simulation, checking at seconds 15 and 25 uses 264 reads across 176 cases. Polling uses 534. Both confirm 168 outcomes with a worst delay of 10 seconds. Polling cuts the mean delay from 4.76 to 2.32 seconds.
+
+[![Reading at the deadline costs 176 reads with a mean lag of 10 seconds. Two scheduled reads cost 264 and average 4.76 seconds. Polling costs 534 and averages 2.32 seconds.](checkout-lag.svg)](checkout_replay.py)
+
+[Simulation](checkout_replay.py) · [Tests](test_checkout_replay.py) · [Discussion in ACP #344](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344#issuecomment-8095074016)
+
+### Try the one-second difference
+
+Run from the repository root with Python 3.12. This experiment uses only the standard library.
+
+```sh
+python3.12 -IB checkout_replay.py --transition 25
+python3.12 -IB checkout_replay.py --transition 26
+python3.12 -IB checkout_replay.py
+python3.12 -B -m unittest -v test_checkout_replay
+```
+
+At **25** the last read distinguishes a completed session from a canceled one. At **26** the two possible outcomes have identical histories up to the deadline. The client must leave the answer open. Compare both timelines with `--strategy poll`.
+
+### What two reads buy
+
+The simulation starts at second 5. A single check at 25 catches every visible outcome but reports an immediate transition 20 seconds late. To keep that delay at 10 seconds or less, a first check must occur by 15. One of the four error settings also makes the client wait until 15. A common two-check schedule therefore needs exactly 15 and 25. The client stops as soon as the bound session reaches a terminal state.
+
+The tests consider all one- and two-check schedules on integer seconds subject to that waiting rule. They also check early reads, silence, guessed cancellations, and attempts to write again. Among the 168 outcomes visible by the deadline, one early read verifies 28. Silence verifies zero.
+
+### Why four pairs remain tied
+
+The fixture crosses two error codes with two hints (absent or 10 seconds),
+22 transition times (every integer second from 5 through 26), and two final
+session states (`completed` or `canceled`). Each of the 176 scenarios has equal
+weight. The original session becomes terminal just before a read at its
+transition time. The client sees only the error fields and requested snapshots.
+
+At t=5 the client can read immediately, except for `idempotency_in_flight`
+with a 10 s hint, when the first early read is at t=15. A stray hint on
+`idempotency_conflict` does not delay a read. Polling stops at the first
+terminal observation for the bound session or at t=25 inclusive.
+
+Pair each scenario with its opposite outcome at the same time and error
+settings. For a transition at t=26, both histories are identical through t=25.
+Any deterministic client forced to choose a terminal state must be wrong at
+least once per such pair. The test also checks that another session's
+`completed` response cannot settle the original session.
+
+A verified report requires a matching observation. Lag runs from transition to
+verified report. The mean includes only verified outcomes.
+Two negative controls start with one early read. Guessing cancellation on
+an unresolved read produced 148 unsupported claims, 74 of them wrong.
+Logging a fresh-key write intent instead produced 148 write events.
+Those events are counters only and never change the simulated session.
+
+### Scope
+
+[Discussion #344](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344#issuecomment-8095074016)
+and [Daniel's experiment](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344#issuecomment-7961694864)
+motivated this independent fixture. [Proposal #345](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/pull/345)
+distinguishes a permanent conflict from a retryable in-flight request in
+[§6.4](https://github.com/KomalSrinivasan/agentic-commerce-protocol/blob/d318839a1c014910da2a34234a722de59759f968/rfcs/rfc.agentic_checkout.md#L271-L300).
+The read schedule is an experimental choice. The
+[session lookup](https://github.com/KomalSrinivasan/agentic-commerce-protocol/blob/d318839a1c014910da2a34234a722de59759f968/spec/unreleased/openapi/openapi.agentic_checkout.yaml#L199-L209)
+supplies status for a known session. This simplified peer assumes zero latency
+and fresh reads. The result concerns session status only. No network, SDK,
+model or payment service runs. Counts on this grid do not estimate real-world rates.
+
+## Server delay hints
 
 The separate [checkout test](test_sdk_retry.py) asks how many requests
 arrive before the application sees a server-supplied `retry_after` hint.
