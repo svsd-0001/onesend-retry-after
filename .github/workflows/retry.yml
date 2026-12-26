@@ -29,6 +29,11 @@ jobs:
         run: |
           python -B -m unittest -v test_checkout_replay
           python -IB checkout_replay.py
+      - name: Check reservation recovery across 210 event orders
+        if: matrix.sdk == '0.30.0'
+        run: |
+          python -B -m unittest -v test_late_commit
+          python -IB late_commit.py
       - name: Install pinned dependencies
         run: |
           python -m pip install -r requirements-common.txt "openai-agents==${{ matrix.sdk }}"
@@ -36,5 +41,7 @@ jobs:
       - name: Check the historical checkout fixture
         if: matrix.sdk == '0.28.0'
         run: python -IB test_sdk_retry.py -q
+      - name: Count Responses requests after a read timeout
+        run: python -IB test_hosted_timeout.py -q
       - name: Measure retry intervals locally
         run: python -IB test_mcp_backoff.py -q
