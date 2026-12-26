@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="561" viewBox="0 0 800 374" role="img" aria-labelledby="title description">
 <title id="title">One worker holds the job. Which step comes first?</title>
   <desc id="description">In schedule ARARRBB, reading before sealing misses a reservation made in between. Sealing before reading blocks the same write and confirms absence.</desc>
-<rect x="0" y="0" width="800" height="374" fill="#365447"/>
+<rect x="0" y="0" width="800" height="374" fill="#171717"/>
 <g font-family="ui-monospace,DejaVu Sans Mono,monospace">
-<rect x="0" y="0" width="800" height="72" fill="#B8C98A"/>
-  <text x="25" y="46" font-size="29" fill="#365447" font-weight="bold" text-anchor="start">One worker already holds the job</text>
-<rect x="728" y="0" width="72" height="72" fill="#7650A8"/>
-<g transform="translate(747 15) scale(.28 .2625)"><path fill-rule="evenodd" transform="translate(0)" fill="#B8C98A" d="M36 0H62L56 35H81L87 0H113L107 35H129L124 63H102L96 97H118L113 125H91L85 160H59L65 125H40L34 160H8L14 125H-8L-3 97H19L25 63H3L8 35H30ZM51 63L45 97H70L76 63Z"/></g>
-  <text x="118" y="128" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="middle">Read empty</text>
-  <text x="400" y="128" font-size="25" fill="#FCFDF6" font-weight="bold" text-anchor="middle">Write lands</text>
-  <text x="682" y="128" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="middle">Seal</text>
-<path d="M223 119h52m-11-11 11 11-11 11M525 119h52m-11-11 11 11-11 11" fill="none" stroke="#B8C98A" stroke-width="3"/>
-<rect x="26" y="152" width="313" height="46" fill="#7650A8"/>
-  <text x="182.5" y="183" font-size="25" fill="#FCFDF6" font-weight="bold" text-anchor="middle">False absence</text>
-  <text x="772" y="183" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">Receipt exists</text>
-  <text x="118" y="272" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="middle">Seal</text>
-  <text x="400" y="272" font-size="25" fill="#FCFDF6" font-weight="bold" text-anchor="middle">Write blocked</text>
-  <text x="682" y="272" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="middle">Read empty</text>
-<path d="M223 263h52m-11-11 11 11-11 11M525 263h52m-11-11 11 11-11 11" fill="none" stroke="#B8C98A" stroke-width="3"/>
-<rect x="26" y="296" width="313" height="46" fill="#B8C98A"/>
-  <text x="182.5" y="327" font-size="25" fill="#365447" font-weight="bold" text-anchor="middle">Verified absence</text>
-  <text x="772" y="327" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">No receipt</text>
-  <path d="M26 220L774 220" stroke="#658070" stroke-width="1"/>
+<rect x="0" y="0" width="800" height="72" fill="#F5F0DC"/>
+  <text x="25" y="46" font-size="29" fill="#171717" font-weight="bold" text-anchor="start">One worker already holds the job</text>
+<rect x="728" y="0" width="72" height="72" fill="#F0442E"/>
+<g transform="translate(747 15) scale(.28 .2625)"><path fill-rule="evenodd" transform="translate(0)" fill="#171717" d="M36 0H62L56 35H81L87 0H113L107 35H129L124 63H102L96 97H118L113 125H91L85 160H59L65 125H40L34 160H8L14 125H-8L-3 97H19L25 63H3L8 35H30ZM51 63L45 97H70L76 63Z"/></g>
+  <text x="118" y="128" font-size="25" fill="#F5F0DC" font-weight="normal" text-anchor="middle">Read empty</text>
+  <text x="400" y="128" font-size="25" fill="#F5F0DC" font-weight="bold" text-anchor="middle">Write lands</text>
+  <text x="682" y="128" font-size="25" fill="#F5F0DC" font-weight="normal" text-anchor="middle">Seal</text>
+<path d="M223 119h52m-11-11 11 11-11 11M525 119h52m-11-11 11 11-11 11" fill="none" stroke="#F0442E" stroke-width="3"/>
+<rect x="26" y="152" width="313" height="46" fill="#F0442E"/>
+  <text x="182.5" y="183" font-size="25" fill="#171717" font-weight="bold" text-anchor="middle">False absence</text>
+  <text x="772" y="183" font-size="25" fill="#F5F0DC" font-weight="normal" text-anchor="end">Receipt exists</text>
+  <text x="118" y="272" font-size="25" fill="#F5F0DC" font-weight="normal" text-anchor="middle">Seal</text>
+  <text x="400" y="272" font-size="25" fill="#F5F0DC" font-weight="bold" text-anchor="middle">Write blocked</text>
+  <text x="682" y="272" font-size="25" fill="#F5F0DC" font-weight="normal" text-anchor="middle">Read empty</text>
+<path d="M223 263h52m-11-11 11 11-11 11M525 263h52m-11-11 11 11-11 11" fill="none" stroke="#F0442E" stroke-width="3"/>
+<rect x="26" y="296" width="313" height="46" fill="#F5F0DC"/>
+  <text x="182.5" y="327" font-size="25" fill="#171717" font-weight="bold" text-anchor="middle">Verified absence</text>
+  <text x="772" y="327" font-size="25" fill="#F5F0DC" font-weight="normal" text-anchor="end">No receipt</text>
+  <path d="M26 220L774 220" stroke="#F5F0DC" stroke-opacity="0.34" stroke-width="1"/>
 </g>
 </svg>

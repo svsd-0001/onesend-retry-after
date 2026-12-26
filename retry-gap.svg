@@ -1,63 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="579" viewBox="0 0 800 386" role="img" aria-labelledby="title description">
 <title id="title">MCP retry gap by Agents SDK version</title>
   <desc id="description">Median time in milliseconds across five samples. Columns show errors -32000, -32001 and control -32603. Rows show 0.28.0 with 2.40, 1.74, 251.55, 0.29.0 with 255.24, 254.17, 251.31, 0.30.0 with 255.36, 254.66, 251.97. Marks indicate the configured 250 ms delay.</desc>
-<rect x="0" y="0" width="800" height="386" fill="#365447"/>
+<rect x="0" y="0" width="800" height="386" fill="#171717"/>
 <g font-family="ui-monospace,DejaVu Sans Mono,monospace">
-<rect x="0" y="0" width="358" height="72" fill="#B8C98A"/>
-<rect x="430" y="0" width="370" height="72" fill="#7650A8"/>
-<g transform="translate(377 15) scale(.28 .2625)"><path fill-rule="evenodd" transform="translate(0)" fill="#B8C98A" d="M36 0H62L56 35H81L87 0H113L107 35H129L124 63H102L96 97H118L113 125H91L85 160H59L65 125H40L34 160H8L14 125H-8L-3 97H19L25 63H3L8 35H30ZM51 63L45 97H70L76 63Z"/></g>
-  <text x="25" y="46" font-size="30" fill="#365447" font-weight="bold" text-anchor="start">MCP retry gap</text>
-  <text x="775" y="45" font-size="23" fill="#FCFDF6" font-weight="bold" text-anchor="end">Median of 5 runs  /  ms</text>
-  <text x="24" y="115" font-size="23" fill="#B8C98A" font-weight="bold" text-anchor="start">Agents SDK</text>
-  <text x="194" y="115" font-size="24" fill="#B8C98A" font-weight="bold" text-anchor="start">-32000</text>
-  <text x="394" y="115" font-size="24" fill="#B8C98A" font-weight="bold" text-anchor="start">-32001</text>
-  <text x="594" y="115" font-size="24" fill="#B8C98A" font-weight="bold" text-anchor="start">-32603</text>
-  <text x="773" y="114" font-size="20" fill="#B8C98A" font-weight="normal" text-anchor="end">ctrl</text>
-  <text x="24" y="166" font-size="28" fill="#FCFDF6" font-weight="bold" text-anchor="start">0.28.0</text>
-  <text x="194" y="162" font-size="29" fill="#B8C98A" font-weight="bold" text-anchor="start">2.40</text>
-<rect x="194" y="173" width="165" height="7" fill="#718C7A"/>
-<rect x="194" y="173" width="1.44" height="7" fill="#B8C98A"/>
-<rect x="194" y="170" width="2" height="13" fill="#B8C98A"/>
-  <path d="M344 168L344 185" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="394" y="162" font-size="29" fill="#B8C98A" font-weight="bold" text-anchor="start">1.74</text>
-<rect x="394" y="173" width="165" height="7" fill="#718C7A"/>
-<rect x="394" y="173" width="1.04" height="7" fill="#B8C98A"/>
-<rect x="394" y="170" width="2" height="13" fill="#B8C98A"/>
-  <path d="M544 168L544 185" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="594" y="162" font-size="29" fill="#FCFDF6" font-weight="bold" text-anchor="start">251.55</text>
-<rect x="594" y="173" width="165" height="7" fill="#718C7A"/>
-<rect x="594" y="173" width="150.93" height="7" fill="#B8C98A"/>
-  <path d="M744 168L744 185" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="24" y="234" font-size="28" fill="#FCFDF6" font-weight="bold" text-anchor="start">0.29.0</text>
-  <text x="194" y="230" font-size="29" fill="#FCFDF6" font-weight="bold" text-anchor="start">255.24</text>
-<rect x="194" y="241" width="165" height="7" fill="#718C7A"/>
-<rect x="194" y="241" width="153.14" height="7" fill="#B8C98A"/>
-  <path d="M344 236L344 253" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="394" y="230" font-size="29" fill="#FCFDF6" font-weight="bold" text-anchor="start">254.17</text>
-<rect x="394" y="241" width="165" height="7" fill="#718C7A"/>
-<rect x="394" y="241" width="152.50" height="7" fill="#B8C98A"/>
-  <path d="M544 236L544 253" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="594" y="230" font-size="29" fill="#FCFDF6" font-weight="bold" text-anchor="start">251.31</text>
-<rect x="594" y="241" width="165" height="7" fill="#718C7A"/>
-<rect x="594" y="241" width="150.79" height="7" fill="#B8C98A"/>
-  <path d="M744 236L744 253" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="24" y="302" font-size="28" fill="#FCFDF6" font-weight="bold" text-anchor="start">0.30.0</text>
-  <text x="194" y="298" font-size="29" fill="#FCFDF6" font-weight="bold" text-anchor="start">255.36</text>
-<rect x="194" y="309" width="165" height="7" fill="#718C7A"/>
-<rect x="194" y="309" width="153.22" height="7" fill="#B8C98A"/>
-  <path d="M344 304L344 321" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="394" y="298" font-size="29" fill="#FCFDF6" font-weight="bold" text-anchor="start">254.66</text>
-<rect x="394" y="309" width="165" height="7" fill="#718C7A"/>
-<rect x="394" y="309" width="152.80" height="7" fill="#B8C98A"/>
-  <path d="M544 304L544 321" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="594" y="298" font-size="29" fill="#FCFDF6" font-weight="bold" text-anchor="start">251.97</text>
-<rect x="594" y="309" width="165" height="7" fill="#718C7A"/>
-<rect x="594" y="309" width="151.18" height="7" fill="#B8C98A"/>
-  <path d="M744 304L744 321" stroke="#FCFDF6" stroke-width="2"/>
-  <path d="M24 336L776 336" stroke="#658070" stroke-width="1"/>
-  <text x="24" y="368" font-size="21" fill="#FCFDF6" font-weight="normal" text-anchor="start">MCP 2.4.0</text>
-<rect x="468" y="358" width="37" height="6" fill="#718C7A"/>
-  <path d="M492 352L492 371" stroke="#FCFDF6" stroke-width="2"/>
-  <text x="776" y="368" font-size="22" fill="#FCFDF6" font-weight="normal" text-anchor="end">250 ms configured</text>
+<rect x="0" y="0" width="358" height="72" fill="#F5F0DC"/>
+<rect x="430" y="0" width="370" height="72" fill="#F0442E"/>
+<g transform="translate(377 15) scale(.28 .2625)"><path fill-rule="evenodd" transform="translate(0)" fill="#F5F0DC" d="M36 0H62L56 35H81L87 0H113L107 35H129L124 63H102L96 97H118L113 125H91L85 160H59L65 125H40L34 160H8L14 125H-8L-3 97H19L25 63H3L8 35H30ZM51 63L45 97H70L76 63Z"/></g>
+  <text x="25" y="46" font-size="30" fill="#171717" font-weight="bold" text-anchor="start">MCP retry gap</text>
+  <text x="775" y="45" font-size="23" fill="#171717" font-weight="bold" text-anchor="end">Median of 5 runs  /  ms</text>
+  <text x="24" y="115" font-size="23" fill="#F5F0DC" font-weight="bold" text-anchor="start">Agents SDK</text>
+  <text x="194" y="115" font-size="24" fill="#F5F0DC" font-weight="bold" text-anchor="start">-32000</text>
+  <text x="394" y="115" font-size="24" fill="#F5F0DC" font-weight="bold" text-anchor="start">-32001</text>
+  <text x="594" y="115" font-size="24" fill="#F5F0DC" font-weight="bold" text-anchor="start">-32603</text>
+  <text x="773" y="114" font-size="20" fill="#F5F0DC" font-weight="normal" text-anchor="end">ctrl</text>
+  <text x="24" y="166" font-size="28" fill="#F5F0DC" font-weight="bold" text-anchor="start">0.28.0</text>
+  <text x="194" y="162" font-size="29" fill="#F0442E" font-weight="bold" text-anchor="start">2.40</text>
+<rect x="194" y="173" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="194" y="173" width="1.44" height="7" fill="#F0442E"/>
+<rect x="194" y="170" width="2" height="13" fill="#F0442E"/>
+  <path d="M344 168L344 185" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="394" y="162" font-size="29" fill="#F0442E" font-weight="bold" text-anchor="start">1.74</text>
+<rect x="394" y="173" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="394" y="173" width="1.04" height="7" fill="#F0442E"/>
+<rect x="394" y="170" width="2" height="13" fill="#F0442E"/>
+  <path d="M544 168L544 185" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="594" y="162" font-size="29" fill="#F5F0DC" font-weight="bold" text-anchor="start">251.55</text>
+<rect x="594" y="173" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="594" y="173" width="150.93" height="7" fill="#F0442E"/>
+  <path d="M744 168L744 185" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="24" y="234" font-size="28" fill="#F5F0DC" font-weight="bold" text-anchor="start">0.29.0</text>
+  <text x="194" y="230" font-size="29" fill="#F5F0DC" font-weight="bold" text-anchor="start">255.24</text>
+<rect x="194" y="241" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="194" y="241" width="153.14" height="7" fill="#F0442E"/>
+  <path d="M344 236L344 253" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="394" y="230" font-size="29" fill="#F5F0DC" font-weight="bold" text-anchor="start">254.17</text>
+<rect x="394" y="241" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="394" y="241" width="152.50" height="7" fill="#F0442E"/>
+  <path d="M544 236L544 253" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="594" y="230" font-size="29" fill="#F5F0DC" font-weight="bold" text-anchor="start">251.31</text>
+<rect x="594" y="241" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="594" y="241" width="150.79" height="7" fill="#F0442E"/>
+  <path d="M744 236L744 253" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="24" y="302" font-size="28" fill="#F5F0DC" font-weight="bold" text-anchor="start">0.30.0</text>
+  <text x="194" y="298" font-size="29" fill="#F5F0DC" font-weight="bold" text-anchor="start">255.36</text>
+<rect x="194" y="309" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="194" y="309" width="153.22" height="7" fill="#F0442E"/>
+  <path d="M344 304L344 321" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="394" y="298" font-size="29" fill="#F5F0DC" font-weight="bold" text-anchor="start">254.66</text>
+<rect x="394" y="309" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="394" y="309" width="152.80" height="7" fill="#F0442E"/>
+  <path d="M544 304L544 321" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="594" y="298" font-size="29" fill="#F5F0DC" font-weight="bold" text-anchor="start">251.97</text>
+<rect x="594" y="309" width="165" height="7" fill="#F5F0DC" fill-opacity="0.22"/>
+<rect x="594" y="309" width="151.18" height="7" fill="#F0442E"/>
+  <path d="M744 304L744 321" stroke="#F5F0DC" stroke-width="2"/>
+  <path d="M24 336L776 336" stroke="#F5F0DC" stroke-opacity="0.34" stroke-width="1"/>
+  <text x="24" y="368" font-size="21" fill="#F5F0DC" font-weight="normal" text-anchor="start">MCP 2.4.0</text>
+<rect x="468" y="358" width="37" height="6" fill="#F5F0DC" fill-opacity="0.22"/>
+  <path d="M492 352L492 371" stroke="#F5F0DC" stroke-width="2"/>
+  <text x="776" y="368" font-size="22" fill="#F5F0DC" font-weight="normal" text-anchor="end">250 ms configured</text>
 </g>
 </svg>

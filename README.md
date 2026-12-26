@@ -7,7 +7,7 @@
 An in-memory peer returns a complete JSON-RPC error for a read-only tool.
 The test records the gap in milliseconds between two `tools/call` requests with one retry enabled.
 
-[![Median gap in ms for errors -32000, -32001 and control -32603. On version 0.28.0 the gaps were 2.40, 1.74 and 251.55. All three exceeded 250 ms on 0.29.0 and 0.30.0.](retry-gap.svg)](samples.txt)
+[![Median gap in ms for errors -32000, -32001 and control -32603. On version 0.28.0 the gaps were 2.40, 1.74 and 251.55. All three exceeded 250 ms on 0.29.0 and 0.30.0.](retry-gap.svg?v=f0442e)](samples.txt)
 
 <details>
 <summary>Median retry gaps in milliseconds</summary>
@@ -69,7 +69,7 @@ makes no claim about lost connections or whether a real tool finished.
 
 **A fresh read can go out of date before the service closes the operation.** In 60 of 210 simulated orders, a worker recorded a reservation after an empty lookup but before closure. Reading after closure classified all 210 correctly, including 36 where the worker had already finished.
 
-[![Reading before closure can miss a reservation. Closing first blocks an unfinished write and preserves any earlier receipt.](late-commit.svg)](late-commit.md)
+[![Reading before closure can miss a reservation. Closing first blocks an unfinished write and preserves any earlier receipt.](late-commit.svg?v=f0442e)](late-commit.md)
 
 [Replay both orders](late-commit.md) · [Check all 1,050 cases](test_late_commit.py) · [Hosted MCP timeouts on three SDK releases](late-commit.md#what-the-sdk-retries)
 
@@ -77,7 +77,7 @@ makes no claim about lost connections or whether a real tool finished.
 
 **Two scheduled reads can match the worst reporting delay of five-second polling.** In this simulation, checking at seconds 15 and 25 uses 264 reads across 176 cases. Polling uses 534. Both confirm 168 outcomes with a worst delay of 10 seconds. Polling cuts the mean delay from 4.76 to 2.32 seconds.
 
-[![Reading at the deadline costs 176 reads with a mean lag of 10 seconds. Two scheduled reads cost 264 and average 4.76 seconds. Polling costs 534 and averages 2.32 seconds.](checkout-lag.svg)](checkout_replay.py)
+[![Reading at the deadline costs 176 reads with a mean lag of 10 seconds. Two scheduled reads cost 264 and average 4.76 seconds. Polling costs 534 and averages 2.32 seconds.](checkout-lag.svg?v=f0442e)](checkout_replay.py)
 
 [Simulation](checkout_replay.py) · [Tests](test_checkout_replay.py) · [Discussion in ACP #344](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/344#issuecomment-8095074016)
 
