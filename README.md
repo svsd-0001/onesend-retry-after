@@ -1,6 +1,6 @@
 # OneSend Sentinel · MCP retries
 
-[SDK release comparison](#reproduce-the-comparison) · [Checkout timing simulator](#checkout-replay) · [Checkout callback](#server-delay-hints)
+[SDK release comparison](#reproduce-the-comparison) · [Late commit](#late-commit) · [Checkout timing simulator](#checkout-replay) · [Checkout callback](#server-delay-hints)
 
 **The client is set to wait 250 ms. How soon does the next tool request arrive?**
 
@@ -57,6 +57,14 @@ below 125 ms for the first two codes on 0.28.0. All other medians must reach
 245 ms, allowing 5 ms of timing slack. Local scheduling can inflate intervals.
 The test checks complete error replies. It sends no server delay hint and
 makes no claim about lost connections or whether a real tool finished.
+
+## Late commit
+
+**A fresh read can go out of date before the service closes the operation.** In 60 of 210 simulated orders, a worker recorded a reservation after an empty lookup but before closure. Reading after closure classified all 210 correctly, including 36 where the worker had already finished.
+
+[![Reading before closure can miss a reservation. Closing first blocks an unfinished write and preserves any earlier receipt.](late-commit.svg)](late-commit.md)
+
+[Replay both orders](late-commit.md) · [Check all 1,050 cases](test_late_commit.py) · [Hosted MCP timeouts on three SDK releases](late-commit.md#what-the-sdk-retries)
 
 ## Checkout replay
 
