@@ -7,11 +7,18 @@
 An in-memory peer returns a complete JSON-RPC error for a read-only tool.
 The test records the gap in milliseconds between two `tools/call` requests with one retry enabled.
 
+[![Median gap in ms for errors -32000, -32001 and control -32603. On version 0.28.0 the gaps were 2.40, 1.74 and 251.55. All three exceeded 250 ms on 0.29.0 and 0.30.0.](retry-gap.svg)](samples.txt)
+
+<details>
+<summary>Median retry gaps in milliseconds</summary>
+
 | SDK | -32000 | -32001 | -32603 |
 | --- | ---: | ---: | ---: |
 | 0.28.0 | 2.40 | 1.74 | 251.55 |
 | 0.29.0 | 255.24 | 254.17 | 251.31 |
 | 0.30.0 | 255.36 | 254.66 | 251.97 |
+
+</details>
 
 [45 measurements](samples.txt) · [Test](test_mcp_backoff.py) · [CI runs](https://github.com/svsd-0001/onesend-retry-after/actions/workflows/retry.yml)
 

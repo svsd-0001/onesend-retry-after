@@ -1,36 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="558" viewBox="0 0 800 372" role="img" aria-labelledby="title description">
 <title id="title">Time to report a checkout outcome</title>
 <desc id="description">All three schedules verify 168 of 176 outcomes. Reading at the deadline costs 176 reads with a mean lag of 10 seconds. Two scheduled reads cost 264 and average 4.76 seconds. Polling costs 534 and averages 2.32 seconds.</desc>
-<rect x="1" y="1" width="798" height="338" rx="14" fill="#0a0a0a" stroke="#32332e" stroke-width="2"/>
+<rect x="0" y="0" width="800" height="372" fill="#365447"/>
 <g font-family="ui-monospace,DejaVu Sans Mono,monospace">
-<rect x="29" y="23" width="7" height="26" rx="0" fill="#b6ff00"/>
-<text x="49" y="46" text-anchor="start" font-weight="bold" font-size="29" fill="#f6f7f1">Same 168 outcomes</text>
-<text x="771" y="45" text-anchor="end" font-weight="normal" font-size="21" fill="#bfc1ba">8 unknown</text>
-<rect x="29" y="68" width="742" height="1" rx="0" fill="#3a3b36"/>
-<text x="27" y="104" text-anchor="start" font-weight="normal" font-size="21" fill="#bfc1ba">Read at</text>
-<text x="495" y="104" text-anchor="end" font-weight="normal" font-size="21" fill="#bfc1ba">Reads</text>
-<text x="638" y="104" text-anchor="end" font-weight="normal" font-size="21" fill="#bfc1ba">Mean lag</text>
-<text x="772" y="104" text-anchor="end" font-weight="normal" font-size="21" fill="#bfc1ba">Max lag</text>
-<text x="27" y="154" text-anchor="start" font-weight="normal" font-size="24" fill="#f6f7f1">25 s</text>
-<rect x="194" y="140" width="214" height="11" rx="2" fill="#30312f"/>
-<rect x="194" y="140" width="70.4" height="11" rx="2" fill="#f6f7f1"/>
-<text x="495" y="154" text-anchor="end" font-weight="normal" font-size="24" fill="#f6f7f1">176</text>
-<text x="638" y="154" text-anchor="end" font-weight="normal" font-size="24" fill="#f6f7f1">10.00 s</text>
-<text x="772" y="154" text-anchor="end" font-weight="normal" font-size="24" fill="#f6f7f1">20 s</text>
-<text x="27" y="214" text-anchor="start" font-weight="normal" font-size="24" fill="#b6ff00">15, 25 s</text>
-<rect x="194" y="200" width="214" height="11" rx="2" fill="#30312f"/>
-<rect x="194" y="200" width="105.6" height="11" rx="2" fill="#b6ff00"/>
-<text x="495" y="214" text-anchor="end" font-weight="bold" font-size="24" fill="#b6ff00">264</text>
-<text x="638" y="214" text-anchor="end" font-weight="bold" font-size="24" fill="#b6ff00">4.76 s</text>
-<text x="772" y="214" text-anchor="end" font-weight="bold" font-size="24" fill="#b6ff00">10 s</text>
-<text x="27" y="274" text-anchor="start" font-weight="normal" font-size="24" fill="#f6f7f1">Every 5 s</text>
-<rect x="194" y="260" width="214" height="11" rx="2" fill="#30312f"/>
-<rect x="194" y="260" width="213.6" height="11" rx="2" fill="#f6f7f1"/>
-<text x="495" y="274" text-anchor="end" font-weight="normal" font-size="24" fill="#f6f7f1">534</text>
-<text x="638" y="274" text-anchor="end" font-weight="normal" font-size="24" fill="#f6f7f1">2.32 s</text>
-<text x="772" y="274" text-anchor="end" font-weight="normal" font-size="24" fill="#f6f7f1">10 s</text>
-<rect x="29" y="297" width="742" height="1" rx="0" fill="#3a3b36"/>
-<text x="28" y="325" text-anchor="start" font-weight="normal" font-size="19" fill="#bfc1ba">176 scenarios</text>
-<text x="771" y="325" text-anchor="end" font-weight="normal" font-size="19" fill="#bfc1ba">Deadline at 25 s</text>
+<rect x="0" y="0" width="504" height="72" fill="#B8C98A"/>
+<rect x="576" y="0" width="224" height="72" fill="#7650A8"/>
+<g transform="translate(523 15) scale(.28 .2625)"><path fill-rule="evenodd" transform="translate(0)" fill="#B8C98A" d="M36 0H62L56 35H81L87 0H113L107 35H129L124 63H102L96 97H118L113 125H91L85 160H59L65 125H40L34 160H8L14 125H-8L-3 97H19L25 63H3L8 35H30ZM51 63L45 97H70L76 63Z"/></g>
+  <text x="25" y="46" font-size="30" fill="#365447" font-weight="bold" text-anchor="start">Same 168 outcomes</text>
+  <text x="775" y="45" font-size="23" fill="#FCFDF6" font-weight="bold" text-anchor="end">8 unknown</text>
+  <text x="25" y="115" font-size="23" fill="#B8C98A" font-weight="bold" text-anchor="start">Read at</text>
+  <text x="487" y="115" font-size="23" fill="#B8C98A" font-weight="bold" text-anchor="end">Reads</text>
+  <text x="630" y="115" font-size="23" fill="#B8C98A" font-weight="bold" text-anchor="end">Mean lag</text>
+  <text x="775" y="115" font-size="23" fill="#B8C98A" font-weight="bold" text-anchor="end">Max lag</text>
+  <text x="25" y="169" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="start">25 s</text>
+<rect x="187" y="154" width="210" height="12" fill="#718C7A"/>
+<rect x="187" y="154" width="69.2" height="12" fill="#FCFDF6"/>
+  <text x="487" y="169" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">176</text>
+  <text x="630" y="169" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">10.00 s</text>
+  <text x="775" y="169" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">20 s</text>
+  <text x="25" y="232" font-size="25" fill="#B8C98A" font-weight="bold" text-anchor="start">15, 25 s</text>
+<rect x="187" y="217" width="210" height="12" fill="#718C7A"/>
+<rect x="187" y="217" width="103.8" height="12" fill="#B8C98A"/>
+  <text x="487" y="232" font-size="25" fill="#B8C98A" font-weight="bold" text-anchor="end">264</text>
+  <text x="630" y="232" font-size="25" fill="#B8C98A" font-weight="bold" text-anchor="end">4.76 s</text>
+  <text x="775" y="232" font-size="25" fill="#B8C98A" font-weight="bold" text-anchor="end">10 s</text>
+  <text x="25" y="295" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="start">Every 5 s</text>
+<rect x="187" y="280" width="210" height="12" fill="#718C7A"/>
+<rect x="187" y="280" width="210.0" height="12" fill="#FCFDF6"/>
+  <text x="487" y="295" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">534</text>
+  <text x="630" y="295" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">2.32 s</text>
+  <text x="775" y="295" font-size="25" fill="#FCFDF6" font-weight="normal" text-anchor="end">10 s</text>
+  <path d="M25 321L775 321" stroke="#658070" stroke-width="1"/>
+  <text x="25" y="354" font-size="21" fill="#FCFDF6" font-weight="normal" text-anchor="start">176 scenarios</text>
+  <text x="775" y="354" font-size="21" fill="#FCFDF6" font-weight="normal" text-anchor="end">Deadline at 25 s</text>
 </g>
 </svg>
