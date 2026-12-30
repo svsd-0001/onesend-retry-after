@@ -19,7 +19,7 @@ I measured the time between two `tools/call` requests to an in-memory peer. On e
 
 </details>
 
-[45 measurements](samples.txt) · [Test](test_mcp_backoff.py) · [CI runs](https://github.com/svsd-0001/onesend-retry-after/actions/workflows/retry.yml)
+[45 measurements](samples.txt) · [Test](test_mcp_backoff.py) · [CI runs](https://github.com/svsd-0001/mcp-retry-timing/actions/workflows/retry.yml)
 
 Each cell is the median of five runs with OpenAI Agents Python on Python 3.12.16 and MCP 2.4.0. Error `-32603` is the control.
 The fixture creates a fresh peer for each run. A monotonic clock measures
