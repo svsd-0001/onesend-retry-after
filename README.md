@@ -1,11 +1,10 @@
-# OneSend Sentinel · MCP retries
+# MCP retry timing
 
 [SDK release comparison](#reproduce-the-comparison) · [Late commit](#late-commit) · [Checkout timing simulator](#checkout-replay) · [Checkout callback](#server-delay-hints)
 
-**The client is set to wait 250 ms. How soon does the next tool request arrive?**
+**250 ms configured. A 1.74 ms median gap on 0.28.0.**
 
-An in-memory peer returns a complete JSON-RPC error for a read-only tool.
-The test records the gap in milliseconds between two `tools/call` requests with one retry enabled.
+I measured the time between two `tools/call` requests to an in-memory peer. On error `-32001`, the median gap rose to **254.17 ms** on 0.29.0.
 
 [![Median gap in ms for errors -32000, -32001 and control -32603. On version 0.28.0 the gaps were 2.40, 1.74 and 251.55. All three exceeded 250 ms on 0.29.0 and 0.30.0.](retry-gap.svg?v=f0442e)](samples.txt)
 
@@ -26,8 +25,8 @@ Each cell is the median of five runs with OpenAI Agents Python on Python 3.12.16
 The fixture creates a fresh peer for each run. A monotonic clock measures
 arrival times, including any session setup between requests.
 
-[svsd-0001 reported the issue](https://github.com/openai/openai-agents-python/issues/6840) and
-[retested the patch](https://github.com/openai/openai-agents-python/pull/6842#issuecomment-7894726446).
+[My report](https://github.com/openai/openai-agents-python/issues/6840) · [Patch retest](https://github.com/openai/openai-agents-python/pull/6842#issuecomment-7894726446) · [Maintainer response](https://github.com/openai/openai-agents-python/issues/6840#issuecomment-7899872880)
+
 The original example succeeded on the second request. This release comparison
 returns an error on both attempts and measures when the second request arrives.
 
